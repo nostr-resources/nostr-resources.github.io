@@ -225,6 +225,7 @@ Web clients:
 - [iris.to](https://iris.to/) - Clean interface & rich in features
 - [x21](https://x21.social/) - Clean interface
 - [nostria](https://nostria.app/) - Explore relay feeds, topics, music, and more
+- [nostr.buzz](https://nostr.buzz/) - Encrypted chats, calls, groups, and a social feed
 - [grimoire](https://grimoire.rocks/) - A nostr client for magicians
 
 On Android you can use the [Kiwi Browser](https://kiwibrowser.com/) to use the
